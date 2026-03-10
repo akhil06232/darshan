@@ -1,0 +1,66 @@
+[
+  {
+    "num_workers": 1,
+    "batch_size": 64,
+    "num_epochs": 3,
+    "total_samples": 109218,
+    "total_data_mb": 5119.59,
+    "epoch_times": [
+      74.7172,
+      80.1102,
+      64.6452
+    ],
+    "avg_epoch_time": 72.3777,
+    "avg_throughput_samples_per_s": 1509.0,
+    "avg_throughput_mb_per_s": 70.73,
+    "scaling_efficiency": 100.0
+  },
+  {
+    "num_workers": 2,
+    "batch_size": 64,
+    "num_epochs": 3,
+    "total_samples": 109218,
+    "total_data_mb": 5119.59,
+    "epoch_times": [
+      52.1133,
+      40.141,
+      40.8703
+    ],
+    "avg_epoch_time": 40.5057,
+    "avg_throughput_samples_per_s": 2696.36,
+    "avg_throughput_mb_per_s": 126.39,
+    "scaling_efficiency": 89.34
+  },
+  {
+    "num_workers": 4,
+    "batch_size": 64,
+    "num_epochs": 3,
+    "total_samples": 109218,
+    "total_data_mb": 5119.59,
+    "epoch_times": [
+      47.013,
+      24.2939,
+      23.0352
+    ],
+    "avg_epoch_time": 23.6645,
+    "avg_throughput_samples_per_s": 4615.26,
+    "avg_throughput_mb_per_s": 216.34,
+    "scaling_efficiency": 76.46
+  },
+  {
+    "num_workers": 8,
+    "batch_size": 64,
+    "num_epochs": 3,
+    "total_samples": 109218,
+    "total_data_mb": 5119.59,
+    "epoch_times": [
+      64.5693,
+      21.4561,
+      24.6482
+    ],
+    "avg_epoch_time": 23.0521,
+    "avg_throughput_samples_per_s": 4737.87,
+    "avg_throughput_mb_per_s": 222.09,
+    "scaling_efficiency": 39.25
+  }
+]
